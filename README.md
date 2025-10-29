@@ -38,12 +38,14 @@ A aplicação é executada via terminal, utilizando o pacote **readline-sync** p
 ---
 
 ## Estrutura do Projeto
-├── db.ts # Configuração da conexão com o PostgreSQL
-├── controleMusica.ts # Lógica principal do menu e operações com músicas
-├── tsconfig.json # Configuração do TypeScript
-├── package.json # Dependências do projeto
-└── README.md # Este arquivo
-
+```
+controleMusica/
+├── db.ts               # Configuração da conexão com o PostgreSQL
+├── controleMusica.ts   # Lógica principal do menu e operações com músicas
+├── tsconfig.json       # Configuração do TypeScript
+├── package.json        # Dependências do projeto
+└── README.md 
+```
 ---
 
 ## Configuração do Banco de Dados
